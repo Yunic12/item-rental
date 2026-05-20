@@ -1,0 +1,319 @@
+/* ============================================
+   LOGIN & REGISTER PAGE - SEPARATE CSS
+   University Color Palette
+   Deep University Blue | Medium Steel Blue | Slate Gray | Light Silver | Pure White
+   ============================================ */
+
+.auth-page {
+    background: url('../images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-container {
+    display: flex;
+    max-width: 1100px;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   LEFT PANEL - BRANDING
+   ============================================ */
+
+.auth-left {
+    flex: 1;
+    background: #004F9F;
+    padding: 48px;
+    color: white;
+}
+
+.brand-content {
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.brand-icon {
+    margin-bottom: 32px;
+}
+
+.brand-icon img {
+    background: white;
+    border-radius: 16px;
+    padding: 10px;
+    width: 70px;
+}
+
+.brand-title {
+    font-size: 28px;
+    margin-bottom: 16px;
+    font-weight: 600;
+}
+
+.brand-description {
+    font-size: 14px;
+    line-height: 1.6;
+    opacity: 0.8;
+    margin-bottom: 40px;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+}
+
+.feature-check {
+    width: 24px;
+    height: 24px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ============================================
+   RIGHT PANEL - FORM
+   ============================================ */
+
+.auth-right {
+    flex: 1;
+    background: transparent;
+    padding: 48px;
+    display: flex;
+    align-items: center;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+}
+
+.form-toggles {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+    background: #F1F5F9;
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    color: #64748B;
+}
+
+.toggle-btn.active {
+    background: #004F9F;
+    color: white;
+}
+
+/* Form Styles */
+.auth-form h2 {
+    font-size: 24px;
+    color: #1E293B;
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.auth-form .form-group {
+    margin-bottom: 20px;
+}
+
+.auth-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.auth-form input:focus {
+    outline: none;
+    border-color: #004F9F;
+    box-shadow: 0 0 0 3px rgba(0, 79, 159, 0.1);
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #004F9F;
+    color: white;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #1C64B4;
+    transform: translateY(-2px);
+}
+
+.btn-block {
+    width: 100%;
+}
+
+/* Alerts */
+.alert {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.alert-error {
+    background-color: #FEE2E2;
+    color: #DC2626;
+    border: 1px solid #FECACA;
+}
+
+.alert-success {
+    background: #D1FAE5;
+    color: #065F46;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Demo Credentials */
+.demo-credentials {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid #D1D5DB;
+    font-size: 12px;
+    color: #64748B;
+    text-align: center;
+}
+
+.demo-credentials p {
+    margin: 5px 0;
+}
+
+/* Form Footer */
+.form-footer {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #64748B;
+}
+
+.form-footer a {
+    color: #004F9F;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .auth-container {
+        flex-direction: column;
+        width: 95%;
+    }
+    
+    .auth-left {
+        padding: 32px;
+        text-align: center;
+    }
+    
+    .auth-right {
+        padding: 32px;
+    }
+    
+    .brand-content {
+        margin: 0 auto;
+    }
+    
+    .feature-list {
+        text-align: left;
+    }
+    
+    .brand-title {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-left {
+        padding: 24px;
+    }
+    
+    .auth-right {
+        padding: 24px;
+    }
+    
+    .form-toggles {
+        gap: 8px;
+    }
+    
+    .toggle-btn {
+        padding: 8px;
+        font-size: 13px;
+    }
+    
+    .auth-form h2 {
+        font-size: 20px;
+    }
+    
+    .brand-title {
+        font-size: 22px;
+    }
+}
